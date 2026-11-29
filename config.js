@@ -90,6 +90,22 @@ window.QUIZ_CONFIG = {
         "Limited images/縮小photo1.png",
       ],
     },
+    { // パターン5：買い物1（日本時間 2026年11月29日 15:00 から）
+      from: "2026-11-29T15:00:00+09:00",
+      images: [
+        "Limited images/買い物1-1.jpg",
+        "Limited images/買い物1-2.jpg",
+        "Limited images/買い物1-3.jpg",
+      ],
+    },
+    { // パターン6：買い物2（日本時間 2026年11月29日 15:00 から）
+      from: "2026-11-29T15:00:00+09:00",
+      images: [
+        "Limited images/買い物2-1.jpg",
+        "Limited images/買い物2-2.jpg",
+        "Limited images/買い物2-3.jpg",
+      ],
+    },
   ],
   rewardIntervalSeconds: 4,    // 次の画像に切り替わるまでの秒数
 
