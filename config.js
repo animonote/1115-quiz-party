@@ -106,6 +106,20 @@ window.QUIZ_CONFIG = {
         "Limited images/買い物2-3.jpg",
       ],
     },
+    { // パターン7：ケーキ（日本時間 2026年12月6日 15:00 から）
+      from: "2026-12-06T15:00:00+09:00",
+      images: [
+        "Limited images/ケーキ1.jpg",
+        "Limited images/ケーキ2.jpg",
+        "Limited images/ケーキ3.jpg",
+      ],
+    },
+    { // パターン8：撮りおろしフォト2（日本時間 2026年12月6日 15:00 から・1枚だけなので切り替えなし）
+      from: "2026-12-06T15:00:00+09:00",
+      images: [
+        "Limited images/縮小photo2.png",
+      ],
+    },
   ],
   rewardIntervalSeconds: 4,    // 次の画像に切り替わるまでの秒数
 
